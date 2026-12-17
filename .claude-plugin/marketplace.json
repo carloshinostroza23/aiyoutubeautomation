@@ -1,0 +1,14 @@
+{
+  "name": "aiyoutubeautomation",
+  "description": "Skills de la Academia AI YouTube Automation para Claude Code.",
+  "owner": {
+    "name": "Academia AI YouTube Automation"
+  },
+  "plugins": [
+    {
+      "name": "aiyoutubeautomation",
+      "source": "./plugins/aiyoutubeautomation",
+      "description": "Skills de la academia AI YouTube Automation: radiografía de empaque, guion con Puente Lógico y edición en CapCut."
+    }
+  ]
+}
